@@ -1,0 +1,18 @@
+# Treat C++ source files as text
+*.cpp text
+*.h text
+*.hpp text
+
+# Ensure consistent line endings for cross-platform
+* text=auto
+
+# Visual Studio solution and project files
+*.sln text
+*.vcxproj text
+*.vcxproj.filters text
+
+# Treat binary files as binary (no line ending conversion)
+*.lib binary
+*.dll binary
+*.pdb binary
+*.ilk binary

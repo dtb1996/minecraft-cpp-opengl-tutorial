@@ -1,0 +1,40 @@
+# ===== Visual Studio =====
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+*.ncb
+*.sdf
+*.opensdf
+*.ipch
+*.cache
+*.db
+*.VC.db
+
+# Build directories
+x64/Debug/
+x64/Release/
+Debug/
+Release/
+bin/
+obj/
+*.idb
+*.pdb
+*.ilk
+*.tlog/
+*.lastbuildstate
+
+# CMake generated files (if you use CMake)
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+
+# Other
+*.log
+*.tmp
+*.bak
+
+# SFML DLLs (keep these if distributing binaries)
+# *.dll
